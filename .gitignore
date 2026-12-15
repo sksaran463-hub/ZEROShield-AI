@@ -1,0 +1,33 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Archives
+*.zip
+*.tar.gz
+*.tgz
+
+# Keys and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*service-account*.json
+*firebase-adminsdk*.json
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary and OS files
+tmp/
+.tmp/
+Thumbs.db
+

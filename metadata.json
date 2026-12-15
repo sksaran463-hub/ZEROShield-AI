@@ -1,0 +1,6 @@
+{
+  "name": "ZEROShield AI",
+  "description": "Production-oriented AI-powered Software Intelligence and Cybersecurity Platform with six independent analysis engines and a 24-module static security scanner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
